@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "title": "Curve Check",
+    "subtitle": "Quick mini-games to learn how scoliosis really works."
+  },
+  "audience_choices": [
+    {
+      "id": "self",
+      "label": "I have scoliosis"
+    },
+    {
+      "id": "ally",
+      "label": "I want to understand"
+    }
+  ],
+  "start_node": "welcome",
+  "nodes": {
+    "welcome": {
+      "speaker": "Guide",
+      "text": {
+        "self": "Hey, glad you're here. A new diagnosis can feel like a lot, so we'll take this one tiny game at a time. No pressure and no wrong-answer game overs.",
+        "ally": "Hey, glad you're here. Learning how scoliosis works makes it easier to be a steady, supportive friend. Let's take it one tiny game at a time."
+      },
+      "choices": [
+        {
+          "label": "Sounds good",
+          "next": "disclaimer"
+        }
+      ],
+      "review": false
+    },
+    "disclaimer": {
+      "speaker": "Note",
+      "text": {
+        "self": "This game is for learning, not medical advice. Every spine is different, so any care decisions should always be made with your doctor or physiotherapist.",
+        "ally": "This game is for learning, not medical advice. Every spine is different, so care decisions should always be made with a doctor or physiotherapist."
+      },
+      "choices": [
+        {
+          "label": "Let's play!",
+          "next": "@microgame:myth_smash"
+        }
+      ],
+      "review": true
+    }
+  },
+  "microgames": {
+    "myth_smash": {
+      "title": "MYTH SMASH!",
+      "prompt": "Tap the MYTHS to smash them! Leave the truths alone.",
+      "base_duration": 10.0,
+      "fact_pool": [
+        "myth_posture",
+        "myth_heavy_bag",
+        "myth_sports",
+        "myth_fault"
+      ],
+      "win_line": {
+        "self": "Boom! Myths cleared.",
+        "ally": "Nice! Myths cleared."
+      },
+      "lose_line": {
+        "self": "Close one! Good to spot these anyway.",
+        "ally": "Close one! Good to spot these anyway."
+      },
+      "cards": [
+        {
+          "id": "c_posture",
+          "text": "Slouching causes scoliosis.",
+          "is_myth": true,
+          "smash_note": "Myth! Posture doesn't cause scoliosis.",
+          "review": true
+        },
+        {
+          "id": "c_bag",
+          "text": "A heavy backpack causes scoliosis.",
+          "is_myth": true,
+          "smash_note": "Myth! Bags can cause soreness, not scoliosis.",
+          "review": true
+        },
+        {
+          "id": "c_no_sport",
+          "text": "People with scoliosis can never play sports.",
+          "is_myth": true,
+          "smash_note": "Myth! Check with a doctor about which sports fit you.",
+          "review": true
+        },
+        {
+          "id": "c_fault",
+          "text": "You caused scoliosis by doing something wrong.",
+          "is_myth": true,
+          "smash_note": "Myth! It isn't anyone's fault.",
+          "review": true
+        },
+        {
+          "id": "c_doc",
+          "text": "A doctor or physio helps choose the right plan.",
+          "is_myth": false,
+          "keep_note": "True! Leave it!",
+          "review": true
+        },
+        {
+          "id": "c_curve",
+          "text": "Scoliosis means the spine curves sideways.",
+          "is_myth": false,
+          "keep_note": "True! Leave it!",
+          "review": true
+        },
+        {
+          "id": "c_unique",
+          "text": "Every person's curve and experience is different.",
+          "is_myth": false,
+          "keep_note": "True! Leave it!",
+          "review": true
+        },
+        {
+          "id": "c_active",
+          "text": "Many people with scoliosis stay active.",
+          "is_myth": false,
+          "keep_note": "True! Leave it!",
+          "review": true
+        }
+      ]
+    }
+  },
+  "ui": {
+    "play_button": "Play",
+    "next_button": "Next",
+    "retry_button": "Play again",
+    "home_button": "Change path",
+    "speed_up": "FASTER!",
+    "lives_label": "LIVES",
+    "score_label": "SCORE",
+    "combo_prefix": "x",
+    "round_prefix": "Round ",
+    "fact_label": "ONE-LINE FACT",
+    "results_title": "Great run!",
+    "results_body": {
+      "self": "You kept going and learned something real. Questions about your spine always belong with your doctor or physiotherapist.",
+      "ally": "Thanks for learning. Listening without fear or jokes makes a big difference. Care decisions belong with a doctor or physiotherapist."
+    },
+    "review_badge": "needs clinical review"
+  }
+}

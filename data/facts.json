@@ -1,0 +1,34 @@
+{
+  "facts": {
+    "myth_posture": {
+      "text": "Scoliosis is not caused by slouching or bad posture — ask your doctor or physiotherapist if you have questions about your curve.",
+      "short": "Slouching does not cause scoliosis.",
+      "review": true
+    },
+    "myth_heavy_bag": {
+      "text": "Heavy backpacks can make your shoulders sore, but they do not cause scoliosis. A doctor or physiotherapist can share comfortable carrying tips.",
+      "short": "Heavy backpacks do not cause scoliosis.",
+      "review": true
+    },
+    "myth_sports": {
+      "text": "Many people with scoliosis stay active in sports and movement. A doctor or physiotherapist can help figure out what is safe for you.",
+      "short": "Ask your doctor — many kids stay active in sports!",
+      "review": true
+    },
+    "myth_fault": {
+      "text": "Scoliosis is nobody's fault — it is not caused by something you ate, wore, or forgot to do.",
+      "short": "Scoliosis is nobody's fault.",
+      "review": true
+    },
+    "brace_team": {
+      "text": "A brace is just one tool a doctor may suggest while you grow. It does not make you weaker.",
+      "short": "A brace never makes you slower or weaker.",
+      "review": true
+    },
+    "every_spine": {
+      "text": "Every spine is different, so care decisions belong with a doctor or physiotherapist.",
+      "short": "Every spine is unique — ask your doctor or physio.",
+      "review": true
+    }
+  }
+}

@@ -1,0 +1,370 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_main"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 0.964706, 0.92549, 1)
+
+[node name="Stage" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HUD" type="PanelContainer" parent="Stage"]
+visible = false
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 36.0
+offset_top = 20.0
+offset_right = -36.0
+offset_bottom = 86.0
+grow_horizontal = 2
+
+[node name="HBox" type="HBoxContainer" parent="Stage/HUD"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="LivesLabel" type="Label" parent="Stage/HUD/HBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.419608, 0.419608, 1)
+theme_override_font_sizes/font_size = 30
+text = "♥ ♥ ♥"
+vertical_alignment = 1
+
+[node name="RoundLabel" type="Label" parent="Stage/HUD/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.176471, 0.14902, 0.25098, 1)
+theme_override_font_sizes/font_size = 24
+text = "Round 1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ComboLabel" type="Label" parent="Stage/HUD/HBox"]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.898039, 0.560784, 0, 1)
+theme_override_font_sizes/font_size = 28
+text = "x2"
+vertical_alignment = 1
+
+[node name="ScoreLabel" type="Label" parent="Stage/HUD/HBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.176471, 0.14902, 0.25098, 1)
+theme_override_font_sizes/font_size = 26
+text = "SCORE 0"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="TimerBar" type="ProgressBar" parent="Stage"]
+visible = false
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 36.0
+offset_top = 98.0
+offset_right = -36.0
+offset_bottom = 122.0
+grow_horizontal = 2
+max_value = 10.0
+value = 10.0
+show_percentage = false
+
+[node name="TitleView" type="Control" parent="Stage"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Card" type="PanelContainer" parent="Stage/TitleView"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -460.0
+offset_top = -220.0
+offset_right = 460.0
+offset_bottom = 220.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Stage/TitleView/Card"]
+layout_mode = 2
+theme_override_constants/separation = 26
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="Stage/TitleView/Card/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.176471, 0.14902, 0.25098, 1)
+theme_override_font_sizes/font_size = 64
+text = "Curve Check"
+horizontal_alignment = 1
+
+[node name="SubtitleLabel" type="Label" parent="Stage/TitleView/Card/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.360784, 0.321569, 0.45098, 1)
+theme_override_font_sizes/font_size = 26
+text = "Quick mini-games to learn how scoliosis really works."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="AudienceBox" type="HBoxContainer" parent="Stage/TitleView/Card/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="StoryView" type="Control" parent="Stage"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Card" type="PanelContainer" parent="Stage/StoryView"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -450.0
+offset_top = -200.0
+offset_right = 450.0
+offset_bottom = 200.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Stage/StoryView/Card"]
+layout_mode = 2
+theme_override_constants/separation = 26
+alignment = 1
+
+[node name="SpeakerLabel" type="Label" parent="Stage/StoryView/Card/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.180392, 0.768627, 0.713726, 1)
+theme_override_font_sizes/font_size = 22
+text = "GUIDE"
+horizontal_alignment = 1
+
+[node name="BodyLabel" type="Label" parent="Stage/StoryView/Card/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.176471, 0.14902, 0.25098, 1)
+theme_override_font_sizes/font_size = 30
+text = ""
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="ChoicesBox" type="HBoxContainer" parent="Stage/StoryView/Card/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="BannerView" type="Control" parent="Stage"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Card" type="PanelContainer" parent="Stage/BannerView"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -420.0
+offset_top = -140.0
+offset_right = 420.0
+offset_bottom = 140.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Stage/BannerView/Card"]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="BannerTitle" type="Label" parent="Stage/BannerView/Card/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.176471, 0.14902, 0.25098, 1)
+theme_override_font_sizes/font_size = 58
+text = "MYTH SMASH!"
+horizontal_alignment = 1
+
+[node name="BannerSub" type="Label" parent="Stage/BannerView/Card/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.176471, 0.14902, 0.25098, 1)
+theme_override_font_sizes/font_size = 26
+text = ""
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="MicrogameHost" type="Control" parent="Stage"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 128.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="FactView" type="Control" parent="Stage"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Card" type="PanelContainer" parent="Stage/FactView"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -460.0
+offset_top = -195.0
+offset_right = 460.0
+offset_bottom = 225.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Stage/FactView/Card"]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="ResultLabel" type="Label" parent="Stage/FactView/Card/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.109804, 0.486275, 0.45098, 1)
+theme_override_font_sizes/font_size = 38
+text = "Boom! Myths cleared."
+horizontal_alignment = 1
+
+[node name="TagLabel" type="Label" parent="Stage/FactView/Card/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.45, 0.4, 0.55, 1)
+theme_override_font_sizes/font_size = 20
+text = "ONE-LINE FACT"
+horizontal_alignment = 1
+
+[node name="FactBody" type="Label" parent="Stage/FactView/Card/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.176471, 0.14902, 0.25098, 1)
+theme_override_font_sizes/font_size = 28
+text = ""
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="NextButton" type="Button" parent="Stage/FactView/Card/VBox"]
+custom_minimum_size = Vector2(260, 72)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Next"
+
+[node name="ResultsView" type="Control" parent="Stage"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Card" type="PanelContainer" parent="Stage/ResultsView"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -460.0
+offset_top = -220.0
+offset_right = 460.0
+offset_bottom = 220.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Stage/ResultsView/Card"]
+layout_mode = 2
+theme_override_constants/separation = 22
+alignment = 1
+
+[node name="ResultsTitle" type="Label" parent="Stage/ResultsView/Card/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.176471, 0.14902, 0.25098, 1)
+theme_override_font_sizes/font_size = 54
+text = "Great run!"
+horizontal_alignment = 1
+
+[node name="ResultsStats" type="Label" parent="Stage/ResultsView/Card/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.898039, 0.560784, 0, 1)
+theme_override_font_sizes/font_size = 28
+text = "Score: 0"
+horizontal_alignment = 1
+
+[node name="ResultsBody" type="Label" parent="Stage/ResultsView/Card/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.176471, 0.14902, 0.25098, 1)
+theme_override_font_sizes/font_size = 26
+text = ""
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Buttons" type="HBoxContainer" parent="Stage/ResultsView/Card/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="RetryButton" type="Button" parent="Stage/ResultsView/Card/VBox/Buttons"]
+custom_minimum_size = Vector2(260, 74)
+layout_mode = 2
+text = "Play again"
+
+[node name="HomeButton" type="Button" parent="Stage/ResultsView/Card/VBox/Buttons"]
+custom_minimum_size = Vector2(240, 74)
+layout_mode = 2
+text = "Change path"
+
+[node name="FlashOverlay" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 1, 1, 0)
